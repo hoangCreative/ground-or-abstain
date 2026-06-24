@@ -14,6 +14,8 @@ with a confident guess.
 
 Origin: the Vietnamese discipline **xac tin**, roughly, verified conviction.
 
+(Tiếng Việt: [README.vi.md](README.vi.md).)
+
 ## What makes it different
 
 Plenty of tools make a model cite a source. This one goes one step further and
@@ -36,6 +38,16 @@ Then the output shows its seams. Every claim is marked SETTLED, with its source
 inline, ASSUMED, or STILL TO VERIFY. A self-check loop runs up to five passes,
 sized to the blast radius, each pass reaching a new source. State is verified
 before acting, and nothing is deleted that cannot be positively located.
+
+## Three granularities
+
+Ground at three scales, because an error hides in any one you skip.
+
+- **Word:** does each load-bearing term mean what you are using it to mean? A misused name is a false statement inside a clean sentence. This tier is the most skipped.
+- **Sentence:** is each assertion grounded in a real source? (the rule above)
+- **Paragraph:** does the whole structure hold, with no step resting on an unchecked one?
+
+The word tier earned its place from a live miss: this skill's own Vietnamese page once used the origin word *xac tin* to mean its opposite, and only checking the word against a dictionary caught it.
 
 ## A quick example
 
@@ -76,6 +88,7 @@ It works wherever the SKILL.md open standard is read. Reload your assistant.
 - `METHODOLOGY.md`, the design account, the prior-art map, and the adversarial test.
 - `tests/`, the twelve-case adversarial bank and the recorded results.
 - `HARNESS.md`, the runtime-enforcement spec that closes what prose cannot.
+- `README.vi.md`, the Vietnamese telling, the discipline named for its origin word.
 - `CHANGELOG.md`, `CITATION.cff`, `LICENSE`.
 
 ## License

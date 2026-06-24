@@ -2,6 +2,20 @@
 
 All notable changes to this skill. Format loosely follows Keep a Changelog. Versions are semantic.
 
+## [2.4.0] - 2026-06-25
+
+The three-granularity release, plus the first Vietnamese page. Grounding now names the three scales it runs at, after a live miss showed that a clean, sourced sentence can still carry a word used in its opposite sense.
+
+### Added
+- A "three granularities" section: ground at the word, sentence, and paragraph scale. The word tier (does each load-bearing term mean what you use it to mean) is the most skipped, and the one that caught this release's own origin slip.
+- A banned move for using a load-bearing term in an unchecked sense.
+- `HARNESS.md` Point 4: a runtime load-bearing-term check, the word tier's enforcement form.
+- `README.vi.md`: the Vietnamese telling of the discipline, named for its origin word xac tin, with the corrected sense (xac, verify, before tin, believe).
+- Adversarial case 13 (a load-bearing term used in its opposite sense) added to the bank.
+
+### Changed
+- METHODOLOGY records the granularity axis and its origin: a bug in the Vietnamese page became the doctrine.
+
 ## [2.3.0] - 2026-06-24
 
 Publish-grade hardening. The first application of the `skill-upgrade` process. No engine prose changed: v2.2.1 already reached the prose ceiling. This release is scaffolding and honesty, not new rules.

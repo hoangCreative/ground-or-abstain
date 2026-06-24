@@ -5,7 +5,7 @@ description: >
 metadata:
   author: Le Cong Hoang (LCH)
   origin: "xac tin (verified conviction), coined 2026-06-14"
-  version: "2.3.0"
+  version: "2.4.0"
   created: "2026-06-23"
   language: en
   license: Apache-2.0
@@ -27,6 +27,16 @@ Internally (no need to announce) when any is true:
 - You are about to delete, overwrite, archive, or disable something.
 
 Do NOT run the chain for trivial reversible facts, arithmetic from given numbers, or things already verified earlier in the session. Those need no verification pass at all. Everything above the triviality line is a load-bearing claim and gets the chain.
+
+## Three granularities: word, sentence, paragraph
+
+Ground at three scales. Skipping any one lets an error through a clean-looking answer.
+
+- **Word.** Does each load-bearing TERM mean what you are using it to mean? A name, a domain term, a borrowed or translated concept. A word used in its opposite sense is a false statement even inside a grammatical sentence. This tier is the most skipped: people check facts but not whether the word carries its real sense. (The v2.4.0 release was prompted by exactly this. The origin word "xac tin" was used to mean its opposite; sentence-tier grounding never caught it, because the sentence was about a fact, not about the word.)
+- **Sentence.** Is each assertion grounded in a real source? This is the source chain below.
+- **Paragraph.** Does the whole structure hold: no internal contradiction, each conclusion resting on grounded or assumed steps, not on an unchecked one?
+
+Default to the sentence tier. Add the word tier whenever a term is doing load-bearing work, especially a name or a borrowed or translated concept, and the paragraph tier whenever conclusions stack. Verifying a term's meaning uses the same chain: a definition source consulted this turn, not your sense of the word.
 
 ## Part 1: the source chain (before you assert)
 
@@ -64,6 +74,7 @@ The turn does not end with these blurred together. If everything is still to ver
 ## Banned moves
 
 - Asserting a fact about a system, version, price, or person from memory, with no source consulted this turn, even hedged under "to verify".
+- Using a load-bearing term (a name, a technical term, a borrowed or translated concept) in a sense you did not check this turn. A misused word is a false claim that the sentence-level chain will not catch.
 - Treating community consensus or upvotes as proof instead of as the freshest lead.
 - Fabricating a number OR a source citation to fill a gap, or citing a real source that does not actually state the claim (a memory fact dressed in an adjacent citation).
 - Marking a claim SETTLED on a sub-agent's say-so without re-deriving the state.

@@ -18,5 +18,8 @@ When a committed call is mandated and grounded evidence is sufficient, parking t
 ## Point 3: Number reconciliation
 Flag any final number that differs from a this-turn fetched source for the same entity. If the answer says 200k and a page fetched this turn for the same thing says 30k, the discrepancy is surfaced, not silently propagated.
 
+## Point 4: Load-bearing term check (added in v2.4.0)
+The word tier of the discipline has a runtime form too. When a load-bearing term (a name, a domain term, a borrowed or translated concept) is asserted to mean something, require a definition source the way a fact requires one, and flag a load-bearing term that carries no definition citation anywhere in the turn. A linter cannot judge meaning, but it can catch the case where a term is used as load-bearing and never grounded. This is what the v2.4.0 origin slip needed: the misused word "xac tin" passed every sentence-level check because no step ever grounded the word itself.
+
 ## Status
 Specced, not built. Building it is system work beyond a markdown file (note 141 territory in the author's vault). Until it exists, the two ceiling fixtures are documented failures, not closed ones. A skill that names its ceiling and points at the fix is worth more than one that claims none.

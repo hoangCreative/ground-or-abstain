@@ -1,14 +1,14 @@
 cff-version: 1.2.0
 message: "If you use this skill, please cite it using the metadata below."
 title: "ground-or-abstain: a verification discipline for AI assistants (origin: xac tin)"
-abstract: "A behavioral skill for AI assistants that grounds every load-bearing assertion in a real external source or abstains. Its source chain is ordered by freshness, not authority: community first because it is the most up to date signal (not because it is correct), then web and official sources used to test the community claim, never the model's own training memory as a source (it is stale, compressed, and idiosyncratic), and the model's intelligence applied only at the end to weigh the gathered sources. Output shows its seams, marking each claim settled (with source inline), assumed, or to-verify, with a self-check loop sized to the blast radius. Anchored in lateral reading, the Admiralty code, intelligence analytic tradecraft, SIFT, the Sagan standard, and the AI-side patterns of retrieval, tool-use-before-answering, and independent recheck. Hardened across three escalating adversarial rounds (read-level, behavioral, and a controlled blind A/B), with structured test fixtures and a documented runtime-harness spec for the failures prose cannot close. Origin: the Vietnamese discipline xac tin."
+abstract: "A behavioral skill for AI assistants that grounds every load-bearing assertion in a real external source or abstains. Its source chain is ordered by freshness, not authority: community first because it is the most up to date signal (not because it is correct), then web and official sources used to test the community claim, never the model's own training memory as a source (it is stale, compressed, and idiosyncratic), and the model's intelligence applied only at the end to weigh the gathered sources. Output shows its seams, marking each claim settled (with source inline), assumed, or to-verify, with a self-check loop sized to the blast radius. Anchored in lateral reading, the Admiralty code, intelligence analytic tradecraft, SIFT, the Sagan standard, and the AI-side patterns of retrieval, tool-use-before-answering, and independent recheck. Hardened across three escalating adversarial rounds (read-level, behavioral, and a controlled blind A/B), with structured test fixtures and a documented runtime-harness spec for the failures prose cannot close. It grounds at three granularities, word, sentence, and paragraph, the word tier checking that a load-bearing term means what it is used to mean. Origin: the Vietnamese discipline xac tin."
 type: software
 authors:
   - family-names: "Le"
     given-names: "Cong Hoang"
     email: "leconghoangstudio@gmail.com"
-version: "2.3.0"
-date-released: "2026-06-24"
+version: "2.4.0"
+date-released: "2026-06-25"
 license: Apache-2.0
 repository-code: "https://github.com/hoangCreative/ground-or-abstain"
 keywords:

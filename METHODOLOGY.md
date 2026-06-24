@@ -23,6 +23,16 @@ These are the load-bearing distinctions, stated by the discipline's author and n
 - **The ban is on the model's INFORMATION, not its INTELLIGENCE.** Its stored facts are barred as a source; its ability to weigh gathered sources is used, and only at the last step.
 - **The output shows its seams.** Every claim is marked settled (with its source inline), assumed, or to-verify. The reader can see which is which.
 
+### The three granularities (added in v2.4.0)
+
+The discipline runs at three scales, and an error can hide in any one:
+
+- **Word.** Whether each load-bearing term carries the sense you are using it in. The most overlooked tier: grounding usually checks facts, not whether a name or a borrowed concept means what the writer assumes.
+- **Sentence.** Whether each assertion is grounded in a real source. The source chain above.
+- **Paragraph.** Whether the structure holds: no contradiction, each step resting on grounded or assumed ground.
+
+This tier was added after a live failure. The skill's own Vietnamese page used the origin word "xac tin" to mean its opposite (the careless reflex), when the word names the cure: verified conviction, xac (verify) before tin (believe). The sentence was grammatical and the surrounding facts were sourced, so sentence-tier grounding passed it. Only word-tier grounding, checking the term against a dictionary, caught it. The fix and the tier were authored together: the bug became the doctrine.
+
 ## 2. Prior art: where each part comes from
 
 This discipline is not a new mechanism. Every moving part has an ancestor. Naming them honestly is part of the method.
